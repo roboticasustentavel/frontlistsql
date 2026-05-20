@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000";
+const API_URL = "https://backendlistsql.onrender.com";
 
 async function loadTasks() {
   const response = await fetch(`${API_URL}/tasks`);
